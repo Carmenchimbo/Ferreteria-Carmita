@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Cliente</title>
+</head>
+<body>
+    <h1>Formulario Cliente</h1>
+
+    <form action="{{ url_for('guardar_txt') }}" method="post">
+        <input type="text" name="nombre" placeholder="Nombre">
+        <button type="submit">Guardar TXT</button>
+    </form>
+
+    <form action="{{ url_for('guardar_json') }}" method="post">
+        <input type="text" name="nombre" placeholder="Nombre">
+        <button type="submit">Guardar JSON</button>
+    </form>
+
+    <form action="{{ url_for('guardar_csv') }}" method="post">
+        <input type="text" name="nombre" placeholder="Nombre">
+        <button type="submit">Guardar CSV</button>
+    </form>
+
+    <form action="{{ url_for('guardar_db') }}" method="post">
+        <input type="text" name="nombre" placeholder="Nombre">
+        <button type="submit">Guardar SQLite</button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('index') }}">Volver al inicio</a>
+</body>
+</html>

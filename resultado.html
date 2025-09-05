@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titulo }}</title>
+</head>
+<body>
+    <h1>{{ titulo }}</h1>
+    <ul>
+        {% for item in datos %}
+            <li>
+                {% if item is string %}
+                    {{ item }}
+                {% elif item is mapping %}
+                    {{ item.nombre }}
+                {% elif item is iterable %}
+                    {{ item | join(", ") }}
+                {% else %}
+                    {{ item }}
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('index') }}">Volver al inicio</a>
+</body>
+</html>

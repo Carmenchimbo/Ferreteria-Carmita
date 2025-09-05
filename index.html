@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ferretería Carmita</title>
+</head>
+<body>
+    <h1>Ferretería Carmita - Persistencia de Datos</h1>
+    <a href="{{ url_for('formulario') }}">Ingresar Cliente</a>
+
+    <h2>Ver Clientes</h2>
+    <ul>
+        <li><a href="{{ url_for('leer_txt') }}">TXT</a></li>
+        <li><a href="{{ url_for('leer_json') }}">JSON</a></li>
+        <li><a href="{{ url_for('leer_csv') }}">CSV</a></li>
+        <li><a href="{{ url_for('leer_db') }}">SQLite</a></li>
+    </ul>
+</body>
+</html>
